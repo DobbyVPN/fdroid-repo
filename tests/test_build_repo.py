@@ -646,7 +646,7 @@ class BuildRepoTests(unittest.TestCase):
             target = Path(raw) / "com.dobby.vpn.yml"
             build_repo.format_metadata(REPO_ROOT / "metadata" / "com.dobby.vpn.yml", target, "2.3.4", 2_003_004)
             metadata = target.read_text(encoding="utf-8")
-            self.assertIn("License: BUSL-1.1", metadata)
+            self.assertIn("License: LicenseRef-PolyForm-Perimeter-1.0.1", metadata)
             self.assertIn("CurrentVersion: 2.3.4", metadata)
             self.assertIn("CurrentVersionCode: 2003004", metadata)
             self.assertIn("AllowedAPKSigningKeys: " + build_repo.ANDROID_SIGNER_SHA256, metadata)
